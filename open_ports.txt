@@ -1,0 +1,14 @@
+-- Open ports --
+open http  
+open https  
+open unknown  
+open http  
+open ajp13  
+open https-alt  
+open cslistener  
+
+PORT     STATE SERVICE
+8008/tcp open  http
+8009/tcp open  ajp13
+8443/tcp open  https-alt
+9000/tcp open  cslistener
